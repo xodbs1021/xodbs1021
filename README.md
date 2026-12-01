@@ -23,12 +23,18 @@ I'm the team lead for **PokeClip**, a three-person project in the AI·SW Maestro
 | **[PokeClip](https://github.com/3K-PokeClip/PokeClip-mono)** | A live-stream highlight and clip service. Media ingestion, recording and playback workflows, AWS infrastructure, and access control. **Team project · integration in progress.** |
 | **[Spring Boot Board](https://github.com/xodbs1021/kty-board-project)** | A personal Java backend project with session authentication, posts and comments, JPA, and EC2/RDS deployment. Explored request routing and view-count behavior. |
 
+### Awards
+
+**SoftBank Hackathon 2026 · Grand Prize (최우수상, 1st place)** in the finals (Seoul, November 7–8, 2026), with a platform for migrating a running service to another cloud. I worked on the AWS–GCP cross-cloud cutover path.
+
 ### Open source · MediaMTX
 
-**5 authored PRs merged** as of October 29, 2026. Contributions:
+**7 authored PRs merged** as of December 1, 2026. Contributions:
 
 | Pull request | Change |
 | :--- | :--- |
+| [#6259](https://github.com/bluenviron/mediamtx/pull/6259) | Logged the failure of every hook command. |
+| [#6379](https://github.com/bluenviron/mediamtx/pull/6379) | Limited HTTP request-body logging to the content types already logged in responses. |
 | [#6427](https://github.com/bluenviron/mediamtx/pull/6427) | Fixed a shutdown hang after certificate persistence fails. |
 | [#6205](https://github.com/bluenviron/mediamtx/pull/6205) | Fixed comparison and sharing of default authentication configuration. |
 | [#6154](https://github.com/bluenviron/mediamtx/pull/6154) | Validated HLS segment counts against the selected HLS variant. |
